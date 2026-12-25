@@ -1,12 +1,13 @@
 cask "jibar" do
-  version "0.1.1"
-  sha256 "51f815f6d7d70f7d82e4f3ed94e92d7779859d42f1c7312222bbbe83428388c4"
+  version "0.1.2"
+  sha256 "15507e6d021c16655d163d7994dc3854b9e0581297638be981469f49fa0a0642"
 
   url "https://github.com/younghyundev/jibar/releases/download/v#{version}/Jibar-#{version}.zip"
   name "Jibar"
   desc "Unofficial menu bar app and search bar for Jira"
   homepage "https://github.com/younghyundev/jibar"
 
+  auto_updates true
   depends_on macos: :sequoia
 
   app "Jibar.app"
