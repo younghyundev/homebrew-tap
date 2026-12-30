@@ -1,6 +1,6 @@
 cask "jibar" do
-  version "0.1.17"
-  sha256 "19b2aebcf5df3c8e9d7efdde3bdfd08b06daab1bbb3882aa48aa03bdabd802e9"
+  version "0.1.18"
+  sha256 "3caf5f7c36c91deb91fee4565a1a891f4ed8f6913af3140c358033df2b2185b0"
 
   url "https://github.com/younghyundev/jibar/releases/download/v#{version}/Jibar-#{version}.zip"
   name "Jibar"
